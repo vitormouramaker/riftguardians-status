@@ -46,5 +46,13 @@
   "minutos_com_problema": 6305,
   "abertos": 0,
   "disponibilidade_pct": 37.45
+ },
+ {
+  "semana": "2026-S49",
+  "ate": "2026-11-30",
+  "incidentes": 2,
+  "minutos_com_problema": 3550,
+  "abertos": 1,
+  "disponibilidade_pct": 64.782
  }
 ]
