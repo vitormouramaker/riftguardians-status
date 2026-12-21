@@ -70,5 +70,13 @@
   "minutos_com_problema": 10080,
   "abertos": 1,
   "disponibilidade_pct": 0.0
+ },
+ {
+  "semana": "2026-S52",
+  "ate": "2026-12-21",
+  "incidentes": 0,
+  "minutos_com_problema": 10080,
+  "abertos": 1,
+  "disponibilidade_pct": 0.0
  }
 ]
